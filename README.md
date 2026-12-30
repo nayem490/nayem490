@@ -2,7 +2,7 @@
 
 ## 🤖 AI Engineering & Exploration
 
-I'm passionate about exploring Artificial Intelligence and building intelligent applications that solve real-world problems. My interests include integrating AI models into software systems, developing LLM-powered applications, and understanding the underlying architecture of AI systems.
+AI-focused Software Developer specializing in LLM integration, RAG systems, AI-powered applications, and intelligent automation. Experienced in leveraging modern AI technologies and software engineering principles to develop scalable, efficient, and practical solutions.
 
 ### 🔬 Current AI Exploration
 
