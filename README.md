@@ -1,41 +1,59 @@
-# Nayem Islam
+## 🤖 AI Engineering & Exploration
 
-Backend Developer
+I'm passionate about exploring Artificial Intelligence and building intelligent applications that solve real-world problems. My interests include integrating AI models into software systems, developing LLM-powered applications, and understanding the underlying architecture of AI systems.
 
-![Nayem Islam](https://avatars.githubusercontent.com/u/94972992?s=400&u=1c5d1ac5bd7bb0ee288146dce9fdbcb83c30d5d6&v=4)
+### 🧠 AI Technologies & Concepts
 
-Demo profile for the Lab Unity server. Contact details below match the developer block on `GET /`.
+- **Large Language Models (LLMs):** GPT, Llama, Qwen
+- **Generative AI:** AI-powered content and application generation
+- **Prompt Engineering:** Structured prompting and context optimization
+- **RAG (Retrieval-Augmented Generation):** Context-aware AI applications
+- **Vector Databases:** Semantic search and embedding storage
+- **Embeddings:** Text embeddings and semantic similarity
+- **AI Agents:** Autonomous workflows and tool calling
+- **Inference Engines:** Local and cloud-based model inference
+- **Multimodal AI:** Text, image, and vision-based AI systems
 
-## About
+### ⚙️ AI Development Stack
 
-I build and maintain the Lab Unity backend: a TypeScript and Express API for the laboratory network, marketplace, and community platform.
+**AI Models & Platforms**
+- OpenAI API
+- Ollama
+- Hugging Face
+- OpenRouter
 
-## Contact
+**AI Application Development**
+- LangChain
+- LlamaIndex
+- Model Context Protocol (MCP)
+- REST API Integration
+- Streaming AI Responses
 
-| | |
-|---|---|
-| Email | [inaeem777@gmail.com](mailto:inaeem777@gmail.com) |
-| GitHub | [github.com/Nayem707](https://github.com/Nayem707) |
-| Portfolio | [Nayem707.github.io](https://Nayem707.github.io) |
-| Location | Netrakona, Mymensingh, Bangladesh |
+**Vector Search & Data**
+- pgvector
+- PostgreSQL
+- MongoDB Vector Search
+- Sentence Transformers
 
-## Skills
+**Development & Infrastructure**
+- Python
+- TypeScript / JavaScript
+- Node.js
+- Docker
+- Git & GitHub
 
-- TypeScript and Node.js
-- Express.js REST APIs
-- PostgreSQL and Prisma
-- JWT authentication
-- File uploads, email, and Stripe billing flows
+### 🔬 Current AI Exploration
 
-## Current project
+- Building LLM-powered applications.
+- Exploring local AI inference and model deployment.
+- Understanding transformer architecture and tokenization.
+- Developing RAG pipelines with vector embeddings.
+- Exploring AI agents, MCP servers, and tool integration.
+- Experimenting with multimodal AI and vision-language models.
+- Optimizing inference performance and resource utilization.
 
-**Lab Unity Server**
+### 🎯 AI Engineering Goals
 
-Production backend for Lab Unity. The API lives at `/api/v1` and covers authentication, profiles, feed, marketplace, messaging, subscriptions, and admin tools.
+My goal is to understand AI beyond API integration — exploring model architecture, inference pipelines, context management, retrieval systems, and the engineering principles behind production-ready AI applications.
 
-| | |
-|---|---|
-| Company | Lab Unity |
-| Website | [labunity.be](https://labunity.be/) |
-| Email | [info@labunity.be](mailto:info@labunity.be) |
-| Address | Chaussée de Bruxelles 176, 6040 Charleroi, Belgium |
+> "I believe the future of software engineering lies in combining intelligent systems with scalable software architecture."
